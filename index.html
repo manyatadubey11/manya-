@@ -1,0 +1,762 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manyata Dubey | Portfolio</title>
+
+<style>
+:root {
+    --cream: #f5f0e7;
+    --beige: #e8ddcc;
+    --brown: #594638;
+    --dark: #30251f;
+    --terracotta: #b87960;
+    --muted: #807267;
+    --white: #fffdf8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+nav {
+    background: rgba(245,240,231,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--beige);
+}
+
+.nav-content {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 750;
+    color: var(--brown);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--terracotta);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 27px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--terracotta);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 55px;
+    padding: 80px 0;
+}
+
+.small-title {
+    color: var(--terracotta);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 7vw, 78px);
+    line-height: 1.12;
+    margin: 18px 0;
+    color: var(--dark);
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--terracotta);
+    font-style: italic;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 570px;
+    font-size: 17px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 23px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 650;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--brown);
+    color: white;
+}
+
+.secondary {
+    border: 1px solid var(--brown);
+    color: var(--brown);
+}
+
+.btn:hover {
+    background: var(--terracotta);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* HERO CARD */
+
+.profile-card {
+    background: var(--beige);
+    padding: 35px;
+    border-radius: 180px 180px 15px 15px;
+    text-align: center;
+    border: 1px solid #d8c8b3;
+}
+
+.profile-circle {
+    width: 125px;
+    height: 125px;
+    background: var(--terracotta);
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin: 0 auto 25px;
+}
+
+.profile-card h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: var(--brown);
+}
+
+.profile-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.profile-info {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #d3c2ae;
+    text-align: left;
+    font-size: 14px;
+    color: var(--brown);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: var(--brown);
+    margin-top: 8px;
+}
+
+.section-heading h2 span {
+    color: var(--terracotta);
+    font-style: italic;
+}
+
+.section-heading p {
+    color: var(--muted);
+    max-width: 650px;
+    margin-top: 10px;
+}
+
+.light-section {
+    background: var(--white);
+}
+
+/* ABOUT AND EDUCATION */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+}
+
+.panel {
+    background: var(--cream);
+    padding: 30px;
+    border: 1px solid var(--beige);
+    border-radius: 10px;
+}
+
+.panel p {
+    color: var(--muted);
+}
+
+.panel h3 {
+    color: var(--brown);
+    margin: 12px 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tag {
+    background: var(--beige);
+    color: var(--brown);
+    border-radius: 30px;
+    padding: 6px 13px;
+    font-size: 12px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--white);
+    padding: 27px;
+    border: 1px solid var(--beige);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--terracotta);
+}
+
+.skill-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--cream);
+    padding: 30px;
+    border: 1px solid var(--beige);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-number {
+    color: var(--terracotta);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 2px;
+}
+
+.project-card h3 {
+    color: var(--brown);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.achievement {
+    display: flex;
+    gap: 18px;
+    background: var(--white);
+    border: 1px solid var(--beige);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.achievement-icon {
+    font-size: 28px;
+}
+
+.achievement h3 {
+    color: var(--brown);
+}
+
+.achievement p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: var(--beige);
+    border: 1px solid #d8c8b3;
+    padding: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.contact-box h2 {
+    font-family: Georgia, serif;
+    color: var(--brown);
+    font-size: 35px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .profile-card {
+        max-width: 420px;
+        margin: auto;
+    }
+
+    .about-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media(max-width: 550px) {
+    .container {
+        width: 91%;
+    }
+
+    .nav-content {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px 17px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 51px;
+    }
+
+    .skills-grid,
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .contact-box {
+        padding: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<div class="container nav-content">
+    <a href="#home" class="logo">Manyata<span>.</span></a>
+
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+</nav>
+
+<!-- HERO -->
+<header class="container hero" id="home">
+
+<div>
+    <div class="small-title">Hello, welcome to my portfolio</div>
+
+    <h1>I'm Manyata<br><span>Dubey.</span></h1>
+
+    <p>
+        A curious engineering student, aspiring software developer,
+        and technology enthusiast passionate about learning,
+        problem-solving, and creating meaningful digital experiences.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Work ↗</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+</div>
+
+<div class="profile-card">
+    <div class="profile-circle">MD</div>
+
+    <h2>Manyata Dubey</h2>
+    <p>Engineering Student | Developer in Progress</p>
+
+    <div class="profile-info">
+        <p>🎓 MITS, Gwalior</p>
+        <p>📚 B.Tech · Second Year</p>
+        <p>💻 Development & Problem Solving</p>
+        <p>📍 India</p>
+    </div>
+</div>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="light-section">
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small-title">Get to know me</div>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="panel">
+            <p>
+                I'm Manyata Dubey, a second-year B.Tech student at
+                Madhav Institute of Technology & Science, Gwalior.
+                I am interested in software development, programming,
+                technology, and solving real-world problems.
+            </p>
+            <br>
+            <p>
+                Currently, I am strengthening my programming,
+                data structures, and web development fundamentals.
+                I enjoy exploring new technologies and learning
+                through practical projects.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Technology</span>
+                <span class="tag">Problem Solving</span>
+                <span class="tag">Web Development</span>
+            </div>
+        </div>
+
+        <div class="panel" id="education">
+            <div class="small-title">Education</div>
+            <h3>Bachelor of Technology</h3>
+            <p><strong>Branch:</strong> [Your Branch]</p>
+            <p>Madhav Institute of Technology & Science</p>
+            <p>Gwalior, Madhya Pradesh</p>
+            <p><strong>Year:</strong> Second Year</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small-title">My technical expertise</div>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies and concepts I am learning and practising.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML & CSS</h3>
+            <p>Web structure, styling and responsive layouts.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Programming fundamentals and web interactivity.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Programming fundamentals and problem solving.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>C++</h3>
+            <p>Programming, logic building and OOP concepts.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🧩</div>
+            <h3>Data Structures</h3>
+            <p>Algorithms and core data structure concepts.</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🔧</div>
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code and ESP32.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="light-section">
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small-title">My work and experiments</div>
+        <h2>Featured <span>Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 01 · IOT</div>
+
+            <h3>Solar Microgrid Monitoring & Fault Detection</h3>
+
+            <p>
+                A smart renewable energy monitoring project designed
+                to track solar energy generation and consumption,
+                monitor electrical parameters, and identify potential
+                faults using sensors and an ESP32-based system.
+                Includes a web dashboard for monitoring.
+            </p>
+
+            <div class="tags">
+                <span class="tag">ESP32</span>
+                <span class="tag">IoT</span>
+                <span class="tag">Sensors</span>
+                <span class="tag">Web Dashboard</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 02 · WEB DEVELOPMENT</div>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal portfolio website developed
+                using HTML and CSS to showcase my education,
+                technical skills, projects, achievements and
+                professional contact information.
+            </p>
+
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Responsive Design</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small-title">My journey so far</div>
+        <h2>Achievements & <span>Activities</span></h2>
+    </div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement">
+            <div class="achievement-icon">🏆</div>
+            <div>
+                <h3>Hackathon Project Experience</h3>
+                <p>
+                    Worked on an intelligent renewable microgrid
+                    monitoring project for a Smart India Hackathon-related
+                    college initiative. Add your exact participation
+                    and result details.
+                </p>
+            </div>
+        </div>
+
+        <div class="achievement">
+            <div class="achievement-icon">🤝</div>
+            <div>
+                <h3>Student Community Involvement</h3>
+                <p>
+                    Participating in technical and student
+                    communities and exploring opportunities
+                    for collaboration and growth.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="light-section">
+<div class="container">
+
+    <div class="contact-box">
+
+        <div>
+            <div class="small-title">Get in touch</div>
+
+            <h2>Let's Connect.</h2>
+
+            <p>
+                Open to learning opportunities, collaborations,
+                internships and meaningful conversations.
+            </p>
+
+            <p><strong>Email:</strong>manyatadubey74@gmail.com</p>
+        </div>
+
+        <a href="manyatadubey74@gmail.com"
+           class="btn primary">
+            Send Me an Email ↗
+        </a>
+
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Manyata Dubey | Designed with HTML & CSS
+</footer>
+
+</body>
+</html>
